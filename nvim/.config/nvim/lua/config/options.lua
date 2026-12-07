@@ -40,5 +40,5 @@ opt.pumheight = 12
 opt.showmode = false
 opt.laststatus = 3
 opt.fillchars = {
-  eob = " ",
+	eob = " ",
 }
