@@ -7,6 +7,3 @@ require("config.autocmds")
 require("config.diagnostics")
 require("config.startup")
 require("config.lazy")
-
--- Enable language servers after loading blink.cmp
-require("config.lsp")
